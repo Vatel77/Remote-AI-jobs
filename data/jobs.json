@@ -1,6 +1,411 @@
 {
   "jobs": [
     {
+      "id": "jobicy-165008",
+      "title": "Implementation Manager, Financial Services",
+      "company": "AlphaSense",
+      "location": "USA",
+      "salary": "USD 100,000 - 120,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T14:29:55+00:00",
+      "url": "https://jobicy.com/jobs/165008-implementation-manager-financial-services"
+    },
+    {
+      "id": "jobicy-165004",
+      "title": "Mid-Market Account Executive",
+      "company": "Fieldguide",
+      "location": "USA",
+      "salary": "USD 100,000 - 120,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T14:29:20+00:00",
+      "url": "https://jobicy.com/jobs/165004-mid-market-account-executive-14"
+    },
+    {
+      "id": "jobicy-165003",
+      "title": "Enterprise Account Executive, Corporate Global Sales",
+      "company": "AlphaSense",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T14:29:18+00:00",
+      "url": "https://jobicy.com/jobs/165003-enterprise-account-executive-corporate-global-sales"
+    },
+    {
+      "id": "jobicy-164998",
+      "title": "Enterprise Account Executive, Corporate",
+      "company": "AlphaSense",
+      "location": "USA",
+      "salary": "USD 105,000 - 140,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T14:29:09+00:00",
+      "url": "https://jobicy.com/jobs/164998-enterprise-account-executive-corporate-2"
+    },
+    {
+      "id": "jobicy-164991",
+      "title": "Account Manager - Nordics",
+      "company": "Elevenlabs",
+      "location": "Sweden",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T13:35:49+00:00",
+      "url": "https://jobicy.com/jobs/164991-account-manager-nordics-2"
+    },
+    {
+      "id": "jobicy-164976",
+      "title": "Regional Sales Manager (South Central)",
+      "company": "Standard Bots",
+      "location": "USA",
+      "salary": "USD 110,000 - 150,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T12:41:42+00:00",
+      "url": "https://jobicy.com/jobs/164976-regional-sales-manager-south-central"
+    },
+    {
+      "id": "jobicy-164972",
+      "title": "Regional Sales Manager (Northeast)",
+      "company": "Standard Bots",
+      "location": "USA",
+      "salary": "USD 110,000 - 150,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T12:41:30+00:00",
+      "url": "https://jobicy.com/jobs/164972-regional-sales-manager-northeast"
+    },
+    {
+      "id": "jobicy-164970",
+      "title": "Project Manager",
+      "company": "Enable",
+      "location": "USA",
+      "salary": "USD 120,000 - 150,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T12:41:24+00:00",
+      "url": "https://jobicy.com/jobs/164970-project-manager-11"
+    },
+    {
+      "id": "jobicy-164948",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean",
+      "company": "Welo Global",
+      "location": "South Korea",
+      "salary": "USD 65 - 81/hourly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T11:02:07+00:00",
+      "url": "https://jobicy.com/jobs/164948-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean"
+    },
+    {
+      "id": "jobicy-164947",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese",
+      "company": "Welo Global",
+      "location": "Japan",
+      "salary": "USD 75 - 90/hourly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T11:02:04+00:00",
+      "url": "https://jobicy.com/jobs/164947-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese"
+    },
+    {
+      "id": "jobicy-164946",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German",
+      "company": "Welo Global",
+      "location": "Germany",
+      "salary": "USD 72 - 87/hourly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T11:02:02+00:00",
+      "url": "https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german"
+    },
+    {
+      "id": "jobicy-164945",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French",
+      "company": "Welo Global",
+      "location": "France",
+      "salary": "USD 60 - 80/hourly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T11:01:59+00:00",
+      "url": "https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french"
+    },
+    {
+      "id": "jobicy-164942",
+      "title": "Technical Support Engineer",
+      "company": "Cribl",
+      "location": "UK",
+      "salary": "GBP 58,000 - 72,000/yearly",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T11:01:05+00:00",
+      "url": "https://jobicy.com/jobs/164942-technical-support-engineer-9"
+    },
+    {
+      "id": "jobicy-164938",
+      "title": "Regional Sales Manager (Bay Area)",
+      "company": "Okta",
+      "location": "USA",
+      "salary": "USD 300,000 - 412,500/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T10:52:42+00:00",
+      "url": "https://jobicy.com/jobs/164938-regional-sales-manager-bay-area"
+    },
+    {
+      "id": "jobicy-164937",
+      "title": "Lead Bioinformatics & Machine Learning Scientist",
+      "company": "Natera",
+      "location": "USA",
+      "salary": "USD 146,000 - 182,000/yearly",
+      "tags": [
+        "Remote",
+        "Data and Analytics",
+        "Machine Learning"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T10:52:19+00:00",
+      "url": "https://jobicy.com/jobs/164937-lead-bioinformatics-machine-learning-scientist"
+    },
+    {
+      "id": "jobicy-164931",
+      "title": "Senior / Staff AI Engineer",
+      "company": "Homebound",
+      "location": "USA",
+      "salary": "USD 160,000 - 220,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T10:52:09+00:00",
+      "url": "https://jobicy.com/jobs/164931-senior-staff-ai-engineer"
+    },
+    {
+      "id": "jobicy-164929",
+      "title": "Enterprise Account Executive, West",
+      "company": "Okta",
+      "location": "USA",
+      "salary": "USD 268,000 - 368,500/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T10:52:05+00:00",
+      "url": "https://jobicy.com/jobs/164929-enterprise-account-executive-west-3"
+    },
+    {
+      "id": "jobicy-164923",
+      "title": "Senior Coordinator, Talent Partnerships",
+      "company": "Later",
+      "location": "Canada, USA",
+      "salary": "USD 70,000 - 78,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:47:05+00:00",
+      "url": "https://jobicy.com/jobs/164923-senior-coordinator-talent-partnerships"
+    },
+    {
+      "id": "jobicy-164922",
+      "title": "VP, Data Center Power & Site Development",
+      "company": "Lambda",
+      "location": "USA",
+      "salary": "USD 400,000 - 500,000/yearly",
+      "tags": [
+        "Remote",
+        "Devops",
+        "Data"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:47:03+00:00",
+      "url": "https://jobicy.com/jobs/164922-vp-data-center-power-site-development"
+    },
+    {
+      "id": "jobicy-164918",
+      "title": "Enterprise Sales Executive, AI Solutions - US-Based",
+      "company": "Toptal",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:46:52+00:00",
+      "url": "https://jobicy.com/jobs/164918-enterprise-sales-executive-ai-solutions-us-based"
+    },
+    {
+      "id": "jobicy-164917",
+      "title": "Manager, Talent Partnerships",
+      "company": "Later",
+      "location": "Canada, USA",
+      "salary": "USD 85,000 - 100,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:46:50+00:00",
+      "url": "https://jobicy.com/jobs/164917-manager-talent-partnerships"
+    },
+    {
+      "id": "jobicy-164916",
+      "title": "VP, Engineering - Data Center Design",
+      "company": "Lambda",
+      "location": "USA",
+      "salary": "USD 400,000 - 500,000/yearly",
+      "tags": [
+        "Remote",
+        "Devops",
+        "Data"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:46:47+00:00",
+      "url": "https://jobicy.com/jobs/164916-vp-engineering-data-center-design"
+    },
+    {
+      "id": "jobicy-157721",
+      "title": "Solutions Delivery Manager",
+      "company": "Zip",
+      "location": "Israel",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T04:00:18+00:00",
+      "url": "https://jobicy.com/jobs/157721-solutions-delivery-manager"
+    },
+    {
+      "id": "jobicy-157809",
+      "title": "Sr. HR Business Partner",
+      "company": "Thumbtack",
+      "location": "USA",
+      "salary": "USD 126,700 - 201,300/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T03:45:35+00:00",
+      "url": "https://jobicy.com/jobs/157809-sr-hr-business-partner"
+    },
+    {
+      "id": "jobicy-157772",
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T03:45:31+00:00",
+      "url": "https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems"
+    },
+    {
+      "id": "jobicy-157756",
+      "title": "Senior Business Development Executive - Quant Sales",
+      "company": "YipitData",
+      "location": "USA",
+      "salary": "USD 300,000 - 300,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T03:45:20+00:00",
+      "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales"
+    },
+    {
+      "id": "jobicy-158122",
+      "title": "Enterprise Account Executive",
+      "company": "Amplitude",
+      "location": "USA",
+      "salary": "USD 255,000 - 383,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-11-30T03:40:44+00:00",
+      "url": "https://jobicy.com/jobs/158122-enterprise-account-executive-31"
+    },
+    {
       "id": "jobicy-164882",
       "title": "Customer Success Manager - EMEA",
       "company": "AppSamurai",
@@ -4095,412 +4500,6 @@
       "postedAt": "Just now",
       "postedAtISO": "2026-11-23T03:40:40+00:00",
       "url": "https://jobicy.com/jobs/156569-engineering-director-business-data"
-    },
-    {
-      "id": "jobicy-156625",
-      "title": "Insights Associate - Retail",
-      "company": "YipitData",
-      "location": "USA",
-      "salary": "USD 100,000 - 110,000/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-23T03:40:36+00:00",
-      "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
-    },
-    {
-      "id": "jobicy-163805",
-      "title": "Solutions Engineer, Singapore",
-      "company": "Cribl",
-      "location": "Singapore",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T05:54:42+00:00",
-      "url": "https://jobicy.com/jobs/163805-solutions-engineer-singapore-2"
-    },
-    {
-      "id": "jobicy-163800",
-      "title": "Regional Sales Director, Singapore",
-      "company": "Cribl",
-      "location": "Singapore",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T05:54:34+00:00",
-      "url": "https://jobicy.com/jobs/163800-regional-sales-director-singapore-2"
-    },
-    {
-      "id": "jobicy-163798",
-      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T05:51:46+00:00",
-      "url": "https://jobicy.com/jobs/163798-english-to-belarusian-review-lead-for-ui-marketing-product-content"
-    },
-    {
-      "id": "jobicy-163790",
-      "title": "Account Manager II",
-      "company": "StackAdapt",
-      "location": "Australia",
-      "salary": "AUD 108,768 - 149,556/yearly",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T05:51:11+00:00",
-      "url": "https://jobicy.com/jobs/163790-account-manager-ii"
-    },
-    {
-      "id": "jobicy-163787",
-      "title": "Engineering Manager - Grafana Infrastructure (Remote, UK)",
-      "company": "Grafana Labs",
-      "location": "Ireland, Spain, UK",
-      "salary": "GBP 107,077 - 128,493/yearly",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:32:42+00:00",
-      "url": "https://jobicy.com/jobs/163787-engineering-manager-grafana-infrastructure-remote-uk"
-    },
-    {
-      "id": "jobicy-163783",
-      "title": "Engineering Manager - Grafana Infrastructure (Remote, Spain)",
-      "company": "Grafana Labs",
-      "location": "Ireland, Spain, UK",
-      "salary": "EUR 96,846 - 116,215/yearly",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:32:18+00:00",
-      "url": "https://jobicy.com/jobs/163783-engineering-manager-grafana-infrastructure-remote-spain"
-    },
-    {
-      "id": "jobicy-163776",
-      "title": "Product Engineering Lead - Andera",
-      "company": "Pear VC",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:27:54+00:00",
-      "url": "https://jobicy.com/jobs/163776-product-engineering-lead-andera"
-    },
-    {
-      "id": "jobicy-163772",
-      "title": "Founding Engineer - Abacus",
-      "company": "Pear VC",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:27:33+00:00",
-      "url": "https://jobicy.com/jobs/163772-founding-engineer-abacus"
-    },
-    {
-      "id": "jobicy-163771",
-      "title": "Senior Data Engineer, Ads Data (AI Native)",
-      "company": "Life360",
-      "location": "Canada, USA",
-      "salary": "USD 129,000 - 192,000/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:27:31+00:00",
-      "url": "https://jobicy.com/jobs/163771-senior-data-engineer-ads-data-ai-native"
-    },
-    {
-      "id": "jobicy-163759",
-      "title": "Principal Agentic Engineer, AI Ecosystem",
-      "company": "Life360",
-      "location": "USA",
-      "salary": "USD 247,000 - 363,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:26:57+00:00",
-      "url": "https://jobicy.com/jobs/163759-principal-agentic-engineer-ai-ecosystem"
-    },
-    {
-      "id": "jobicy-156449",
-      "title": "Senior Manager, Professional Services - EMEA",
-      "company": "Chainguard",
-      "location": "EMEA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:05:10+00:00",
-      "url": "https://jobicy.com/jobs/156449-senior-manager-professional-services-emea"
-    },
-    {
-      "id": "jobicy-156447",
-      "title": "Senior Manager, Customer Success Management - EMEA/APJ",
-      "company": "Chainguard",
-      "location": "EMEA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:05:08+00:00",
-      "url": "https://jobicy.com/jobs/156447-senior-manager-customer-success-management-emea-apj"
-    },
-    {
-      "id": "jobicy-156418",
-      "title": "Senior DevOps Engineer - LATAM",
-      "company": "Luxury Presence",
-      "location": "LATAM",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:01:03+00:00",
-      "url": "https://jobicy.com/jobs/156418-senior-devops-engineer-latam-2"
-    },
-    {
-      "id": "jobicy-156460",
-      "title": "Senior Director, Agentic Engineering",
-      "company": "Lightspeed Commerce",
-      "location": "USA",
-      "salary": "USD 300,000 - 360,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:54+00:00",
-      "url": "https://jobicy.com/jobs/156460-senior-director-agentic-engineering"
-    },
-    {
-      "id": "jobicy-156461",
-      "title": "Local Visibility Optimization",
-      "company": "SOCi",
-      "location": "Canada",
-      "salary": "CAD 49,500 - 54,000/yearly",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:40+00:00",
-      "url": "https://jobicy.com/jobs/156461-local-visibility-optimization"
-    },
-    {
-      "id": "jobicy-156446",
-      "title": "Senior ERP Solutions Consultant (German Fluency)",
-      "company": "Zip",
-      "location": "Germany",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:29+00:00",
-      "url": "https://jobicy.com/jobs/156446-senior-erp-solutions-consultant-german-fluency"
-    },
-    {
-      "id": "jobicy-156438",
-      "title": "Senior Manager, Client Analytics Partner",
-      "company": "StackAdapt",
-      "location": "UK",
-      "salary": "GBP 114,773 - 157,758/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:27+00:00",
-      "url": "https://jobicy.com/jobs/156438-senior-manager-client-analytics-partner"
-    },
-    {
-      "id": "jobicy-156437",
-      "title": "Senior Customer Success Manager - Germany",
-      "company": "Chainguard",
-      "location": "Germany",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:25+00:00",
-      "url": "https://jobicy.com/jobs/156437-senior-customer-success-manager-germany"
-    },
-    {
-      "id": "jobicy-156436",
-      "title": "Research Engineer - Web Crawlers",
-      "company": "Elevenlabs",
-      "location": "Bulgaria, Poland, UK, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:23+00:00",
-      "url": "https://jobicy.com/jobs/156436-research-engineer-web-crawlers"
-    },
-    {
-      "id": "jobicy-156435",
-      "title": "Senior Analyst, GTM, Verticals, and Performance",
-      "company": "StackAdapt",
-      "location": "UK",
-      "salary": "GBP 53,894 - 74,105/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:21+00:00",
-      "url": "https://jobicy.com/jobs/156435-senior-analyst-gtm-verticals-and-performance"
-    },
-    {
-      "id": "jobicy-156434",
-      "title": "Regional Director Sales - CEUR",
-      "company": "Chainguard",
-      "location": "Germany",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:19+00:00",
-      "url": "https://jobicy.com/jobs/156434-regional-director-sales-ceur"
-    },
-    {
-      "id": "jobicy-156432",
-      "title": "Partner Sales Engineer",
-      "company": "Chainguard",
-      "location": "France, Germany",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:16+00:00",
-      "url": "https://jobicy.com/jobs/156432-partner-sales-engineer"
-    },
-    {
-      "id": "jobicy-156420",
-      "title": "Enterprise Account Executive - Texas",
-      "company": "DevRev",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-22T04:00:09+00:00",
-      "url": "https://jobicy.com/jobs/156420-enterprise-account-executive-texas"
-    },
-    {
-      "id": "jobicy-163640",
-      "title": "Senior Technical Project Manager (Base Infra)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-21T10:35:02+00:00",
-      "url": "https://jobicy.com/jobs/163640-senior-technical-project-manager-base-infra"
-    },
-    {
-      "id": "jobicy-163639",
-      "title": "Senior System Engineer (Virtual Private Cloud Team)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-21T10:34:46+00:00",
-      "url": "https://jobicy.com/jobs/163639-senior-system-engineer-virtual-private-cloud-team-2"
-    },
-    {
-      "id": "jobicy-163638",
-      "title": "Principal Manager, ML Solutions Architecture - Token Factory",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "Machine Learning"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-21T10:34:44+00:00",
-      "url": "https://jobicy.com/jobs/163638-principal-manager-ml-solutions-architecture-token-factory"
     }
   ]
 }
