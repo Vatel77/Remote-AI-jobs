@@ -1,6 +1,396 @@
 {
   "jobs": [
     {
+      "id": "jobicy-168082",
+      "title": "Senior Accountant, Corporate Accounting",
+      "company": "Liftoff",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T13:12:42+00:00",
+      "url": "https://jobicy.com/jobs/168082-senior-accountant-corporate-accounting"
+    },
+    {
+      "id": "jobicy-168077",
+      "title": "Manager, Financial Reporting",
+      "company": "Liftoff",
+      "location": "USA",
+      "salary": "USD 116,000 - 185,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T13:12:06+00:00",
+      "url": "https://jobicy.com/jobs/168077-manager-financial-reporting-2"
+    },
+    {
+      "id": "jobicy-168074",
+      "title": "Client Revenue Manager",
+      "company": "Beyond",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T13:11:59+00:00",
+      "url": "https://jobicy.com/jobs/168074-client-revenue-manager-2"
+    },
+    {
+      "id": "jobicy-168071",
+      "title": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort)",
+      "company": "Foundry for Good",
+      "location": "Philippines",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:19:34+00:00",
+      "url": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort"
+    },
+    {
+      "id": "jobicy-168069",
+      "title": "AI Native Website Developer & Designer",
+      "company": "Foundry for Good",
+      "location": "Philippines",
+      "salary": "PHP 110,000 - 150,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:18:57+00:00",
+      "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer"
+    },
+    {
+      "id": "jobicy-168063",
+      "title": "AI-Enabled Copywriter (In-House)",
+      "company": "Foundry for Good",
+      "location": "Philippines",
+      "salary": "PHP 100,000 - 100,000/monthly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:18:05+00:00",
+      "url": "https://jobicy.com/jobs/168063-ai-enabled-copywriter-in-house"
+    },
+    {
+      "id": "jobicy-168054",
+      "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
+      "company": "Pliant",
+      "location": "Europe",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:17:08+00:00",
+      "url": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d"
+    },
+    {
+      "id": "jobicy-168050",
+      "title": "Payment Program Manager – Card Issuing (m/f/d)",
+      "company": "Pliant",
+      "location": "Germany",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:16:59+00:00",
+      "url": "https://jobicy.com/jobs/168050-payment-program-manager-card-issuing-m-f-d"
+    },
+    {
+      "id": "jobicy-168045",
+      "title": "Staff Site Reliability Engineer, FinOps",
+      "company": "Sumo Logic",
+      "location": "Costa Rica",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:16:12+00:00",
+      "url": "https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops"
+    },
+    {
+      "id": "jobicy-168044",
+      "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
+      "company": "Pliant",
+      "location": "Europe",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T12:16:09+00:00",
+      "url": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d"
+    },
+    {
+      "id": "jobicy-168042",
+      "title": "Senior Field Marketing Manager, Events",
+      "company": "Harness",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T10:47:59+00:00",
+      "url": "https://jobicy.com/jobs/168042-senior-field-marketing-manager-events-2"
+    },
+    {
+      "id": "jobicy-168041",
+      "title": "Developer Relations Engineer - UK",
+      "company": "Storyblok",
+      "location": "UK",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T10:47:57+00:00",
+      "url": "https://jobicy.com/jobs/168041-developer-relations-engineer-uk"
+    },
+    {
+      "id": "jobicy-168036",
+      "title": "Deployment Strategist - AppSec",
+      "company": "Harness",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T10:47:16+00:00",
+      "url": "https://jobicy.com/jobs/168036-deployment-strategist-appsec"
+    },
+    {
+      "id": "jobicy-168035",
+      "title": "Account Executive - North Eastern USA",
+      "company": "Storyblok",
+      "location": "USA",
+      "salary": "USD 98,000 - 142,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T10:47:14+00:00",
+      "url": "https://jobicy.com/jobs/168035-account-executive-north-eastern-usa"
+    },
+    {
+      "id": "jobicy-168033",
+      "title": "Lead Data Scientist, Causal Inference & Clinical Outcomes Contractor",
+      "company": "Phamily",
+      "location": "USA",
+      "salary": "USD 150 - 150/hourly",
+      "tags": [
+        "Remote",
+        "Data and Analytics",
+        "Data"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T10:47:11+00:00",
+      "url": "https://jobicy.com/jobs/168033-lead-data-scientist-causal-inference-clinical-outcomes-contractor"
+    },
+    {
+      "id": "jobicy-168024",
+      "title": "Manager, Enterprise Sales - Germany",
+      "company": "Zip",
+      "location": "Germany",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T09:10:45+00:00",
+      "url": "https://jobicy.com/jobs/168024-manager-enterprise-sales-germany"
+    },
+    {
+      "id": "jobicy-168017",
+      "title": "AI Compiler Engineer",
+      "company": "EnCharge AI",
+      "location": "Canada, Germany, Norway, USA",
+      "salary": "USD 190,000 - 255,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T06:16:05+00:00",
+      "url": "https://jobicy.com/jobs/168017-ai-compiler-engineer"
+    },
+    {
+      "id": "jobicy-168012",
+      "title": "Account Executive - Brazil - Mid Market",
+      "company": "Elevenlabs",
+      "location": "Brazil",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T06:14:27+00:00",
+      "url": "https://jobicy.com/jobs/168012-account-executive-brazil-mid-market"
+    },
+    {
+      "id": "jobicy-168010",
+      "title": "Sales Development - ANZ",
+      "company": "Elevenlabs",
+      "location": "Australia, New Zealand",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T06:14:22+00:00",
+      "url": "https://jobicy.com/jobs/168010-sales-development-anz-2"
+    },
+    {
+      "id": "jobicy-167994",
+      "title": "(Senior) Product Manager - Member Management (m/f/d)",
+      "company": "Pliant",
+      "location": "Europe",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:22:32+00:00",
+      "url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d"
+    },
+    {
+      "id": "jobicy-167990",
+      "title": "Regional Marketing Manager, LATAM",
+      "company": "Amplitude",
+      "location": "Brazil",
+      "salary": "BRL 270,000 - 370,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:21:41+00:00",
+      "url": "https://jobicy.com/jobs/167990-regional-marketing-manager-latam"
+    },
+    {
+      "id": "jobicy-167989",
+      "title": "Strategic Account Executive, Singapore",
+      "company": "Fieldguide",
+      "location": "Singapore",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:21:39+00:00",
+      "url": "https://jobicy.com/jobs/167989-strategic-account-executive-singapore-3"
+    },
+    {
+      "id": "jobicy-167986",
+      "title": "Partner Engineer",
+      "company": "Contentstack",
+      "location": "EMEA",
+      "salary": "EUR 80,000 - 100,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:21:32+00:00",
+      "url": "https://jobicy.com/jobs/167986-partner-engineer-3"
+    },
+    {
+      "id": "jobicy-167985",
+      "title": "Payments & Fraud Operations Specialist (m/f/d)",
+      "company": "Pliant",
+      "location": "Germany",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:21:28+00:00",
+      "url": "https://jobicy.com/jobs/167985-payments-fraud-operations-specialist-m-f-d"
+    },
+    {
+      "id": "jobicy-167976",
+      "title": "VP, Sales & Strategic Partnerships",
+      "company": "Strala",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:18:31+00:00",
+      "url": "https://jobicy.com/jobs/167976-vp-sales-strategic-partnerships"
+    },
+    {
+      "id": "jobicy-167975",
+      "title": "HR Operations & Recruiting Specialist Part Time",
+      "company": "FS Studio",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-08T03:18:29+00:00",
+      "url": "https://jobicy.com/jobs/167975-hr-operations-recruiting-specialist-part-time"
+    },
+    {
       "id": "jobicy-167948",
       "title": "Enterprise Account Executive - Iberia",
       "company": "Pigment",
@@ -3841,7 +4231,7 @@
         "Software Development",
         "AI"
       ],
-      "postedAt": "8 days ago",
+      "postedAt": "9 days ago",
       "postedAtISO": "2026-11-29T18:56:57",
       "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
     },
@@ -4114,396 +4504,6 @@
       "postedAt": "Just now",
       "postedAtISO": "2026-11-29T09:30:48+00:00",
       "url": "https://jobicy.com/jobs/164856-affiliate-manager-remote-bulgaria"
-    },
-    {
-      "id": "jobicy-164855",
-      "title": "Performance Marketer (Remote - Spain)",
-      "company": "EverAI",
-      "location": "Spain",
-      "salary": "EUR 47,000 - 65,000/yearly",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:46+00:00",
-      "url": "https://jobicy.com/jobs/164855-performance-marketer-remote-spain"
-    },
-    {
-      "id": "jobicy-164854",
-      "title": "Affiliate Manager (Remote - Lithuania)",
-      "company": "EverAI",
-      "location": "Lithuania",
-      "salary": "EUR 30,000 - 45,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:44+00:00",
-      "url": "https://jobicy.com/jobs/164854-affiliate-manager-remote-lithuania"
-    },
-    {
-      "id": "jobicy-164853",
-      "title": "Site Reliability Engineer in Hardware Infrastructure",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:42+00:00",
-      "url": "https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2"
-    },
-    {
-      "id": "jobicy-164852",
-      "title": "Affiliate Manager (Remote - UAE)",
-      "company": "EverAI",
-      "location": "UAE",
-      "salary": "EUR 30,000 - 45,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:40+00:00",
-      "url": "https://jobicy.com/jobs/164852-affiliate-manager-remote-uae"
-    },
-    {
-      "id": "jobicy-164851",
-      "title": "Senior Technical Program Manager - New Data Center Launches",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:38+00:00",
-      "url": "https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2"
-    },
-    {
-      "id": "jobicy-164850",
-      "title": "Affiliate Manager (Remote - Serbia)",
-      "company": "EverAI",
-      "location": "Serbia",
-      "salary": "EUR 30,000 - 45,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:36+00:00",
-      "url": "https://jobicy.com/jobs/164850-affiliate-manager-remote-serbia"
-    },
-    {
-      "id": "jobicy-164849",
-      "title": "Senior Technical Product Manager - Inference Platform",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:34+00:00",
-      "url": "https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform"
-    },
-    {
-      "id": "jobicy-164848",
-      "title": "Affiliate Manager (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland",
-      "salary": "EUR 30,000 - 45,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:32+00:00",
-      "url": "https://jobicy.com/jobs/164848-affiliate-manager-remote-poland"
-    },
-    {
-      "id": "jobicy-164847",
-      "title": "Senior Technical Product Manager - AI Compute Platform",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:30+00:00",
-      "url": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2"
-    },
-    {
-      "id": "jobicy-164846",
-      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
-      "company": "EverAI",
-      "location": "Netherlands, Portugal",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:02+00:00",
-      "url": "https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands"
-    },
-    {
-      "id": "jobicy-164845",
-      "title": "Senior Systems HPC Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:30:00+00:00",
-      "url": "https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2"
-    },
-    {
-      "id": "jobicy-164844",
-      "title": "LLM Engineer — Post-Training (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland, Portugal",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:58+00:00",
-      "url": "https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland"
-    },
-    {
-      "id": "jobicy-164843",
-      "title": "Senior System Engineer (CloudGate)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:56+00:00",
-      "url": "https://jobicy.com/jobs/164843-senior-system-engineer-cloudgate-2"
-    },
-    {
-      "id": "jobicy-164842",
-      "title": "LLM Engineer — Post-Training (Remote - Germany)",
-      "company": "EverAI",
-      "location": "Germany, Portugal",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:54+00:00",
-      "url": "https://jobicy.com/jobs/164842-llm-engineer-post-training-remote-germany"
-    },
-    {
-      "id": "jobicy-164841",
-      "title": "Senior Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:52+00:00",
-      "url": "https://jobicy.com/jobs/164841-senior-software-engineer-ydb-team-2"
-    },
-    {
-      "id": "jobicy-164840",
-      "title": "LLM Engineer — Post-Training (Remote - France)",
-      "company": "EverAI",
-      "location": "France, Portugal",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:26+00:00",
-      "url": "https://jobicy.com/jobs/164840-llm-engineer-post-training-remote-france"
-    },
-    {
-      "id": "jobicy-164839",
-      "title": "Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)",
-      "company": "Nebius",
-      "location": "Europe, Israel",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:24+00:00",
-      "url": "https://jobicy.com/jobs/164839-senior-software-engineer-agentic-search-web-rendering-chromium-2"
-    },
-    {
-      "id": "jobicy-164838",
-      "title": "LLM Engineer — Post-Training (Remote - Italy)",
-      "company": "EverAI",
-      "location": "Italy, Portugal",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:22+00:00",
-      "url": "https://jobicy.com/jobs/164838-llm-engineer-post-training-remote-italy"
-    },
-    {
-      "id": "jobicy-164837",
-      "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:29:20+00:00",
-      "url": "https://jobicy.com/jobs/164837-senior-site-reliability-engineer-token-factory-inference-platform-2"
-    },
-    {
-      "id": "jobicy-164835",
-      "title": "LLM Engineer — Post-Training (Remote - Portugal)",
-      "company": "EverAI",
-      "location": "Portugal, Spain",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:53+00:00",
-      "url": "https://jobicy.com/jobs/164835-llm-engineer-post-training-remote-portugal"
-    },
-    {
-      "id": "jobicy-164834",
-      "title": "Senior Site Reliability Engineer (SRE, Compute Node Team)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:51+00:00",
-      "url": "https://jobicy.com/jobs/164834-senior-site-reliability-engineer-sre-compute-node-team-2"
-    },
-    {
-      "id": "jobicy-164833",
-      "title": "Senior Software Engineer, Security Assurance | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany, Ireland, Spain, Sweden, UK",
-      "salary": "EUR 97,034 - 116,441/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:49+00:00",
-      "url": "https://jobicy.com/jobs/164833-senior-software-engineer-security-assurance-germany-remote-2"
-    },
-    {
-      "id": "jobicy-164831",
-      "title": "LLM Engineer — Post-Training (Remote - Spain)",
-      "company": "EverAI",
-      "location": "Spain",
-      "salary": "EUR 75,000 - 125,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:23+00:00",
-      "url": "https://jobicy.com/jobs/164831-llm-engineer-post-training-remote-spain"
-    },
-    {
-      "id": "jobicy-164830",
-      "title": "Senior Site Reliability Engineer (SRE)",
-      "company": "Nebius",
-      "location": "Europe, Israel",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:21+00:00",
-      "url": "https://jobicy.com/jobs/164830-senior-site-reliability-engineer-sre-2"
-    },
-    {
-      "id": "jobicy-164828",
-      "title": "Commercial Solutions Engineer | UK | Remote",
-      "company": "Grafana Labs",
-      "location": "UK",
-      "salary": "GBP 106,000 - 127,500/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:28:20+00:00",
-      "url": "https://jobicy.com/jobs/164828-commercial-solutions-engineer-uk-remote"
-    },
-    {
-      "id": "jobicy-164826",
-      "title": "Affiliate Manager (Remote - Greece)",
-      "company": "EverAI",
-      "location": "Greece",
-      "salary": "EUR 30,000 - 45,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-11-29T09:21:12+00:00",
-      "url": "https://jobicy.com/jobs/164826-affiliate-manager-remote-greece"
     }
   ]
 }
