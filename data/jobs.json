@@ -1,6 +1,501 @@
 {
   "jobs": [
     {
+      "id": "jobicy-169066",
+      "title": "Cloud Alliance Manager (Remote: US East Coast)",
+      "company": "Veeam Software",
+      "location": "USA",
+      "salary": "USD 152,772 - 391,200/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:22:06+00:00",
+      "url": "https://jobicy.com/jobs/169066-cloud-alliance-manager-remote-us-east-coast"
+    },
+    {
+      "id": "jobicy-169065",
+      "title": "Senior Support Engineer I",
+      "company": "Afresh",
+      "location": "USA",
+      "salary": "USD 130,000 - 195,000/yearly",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:22:03+00:00",
+      "url": "https://jobicy.com/jobs/169065-senior-support-engineer-i"
+    },
+    {
+      "id": "jobicy-169064",
+      "title": "Enterprise Account Executive, Acquisition | New York | Remote",
+      "company": "Grafana Labs",
+      "location": "USA",
+      "salary": "USD 280,000 - 310,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:22:00+00:00",
+      "url": "https://jobicy.com/jobs/169064-enterprise-account-executive-acquisition-new-york-remote"
+    },
+    {
+      "id": "jobicy-169062",
+      "title": "Alliances Sales Director - GSI",
+      "company": "Veeam Software",
+      "location": "USA",
+      "salary": "USD 202,014 - 517,440/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:21:54+00:00",
+      "url": "https://jobicy.com/jobs/169062-alliances-sales-director-gsi"
+    },
+    {
+      "id": "jobicy-169060",
+      "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
+      "company": "Grafana Labs",
+      "location": "Canada, USA",
+      "salary": "USD 189,374 - 227,249/yearly",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:21:21+00:00",
+      "url": "https://jobicy.com/jobs/169060-engineering-manager-grafana-infrastructure-usa-remote"
+    },
+    {
+      "id": "jobicy-169057",
+      "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
+      "company": "Grafana Labs",
+      "location": "Canada, USA",
+      "salary": "CAD 192,891 - 231,469/yearly",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:21:15+00:00",
+      "url": "https://jobicy.com/jobs/169057-engineering-manager-grafana-infrastructure-canada-remote"
+    },
+    {
+      "id": "jobicy-169055",
+      "title": "VP of People",
+      "company": "Maze",
+      "location": "USA",
+      "salary": "USD 238,000 - 281,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T14:21:09+00:00",
+      "url": "https://jobicy.com/jobs/169055-vp-of-people-2"
+    },
+    {
+      "id": "jobicy-169050",
+      "title": "Niva - Software Engineer",
+      "company": "Silver.dev",
+      "location": "Argentina, Brazil",
+      "salary": "USD 90,000 - 120,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T12:12:29+00:00",
+      "url": "https://jobicy.com/jobs/169050-niva-software-engineer"
+    },
+    {
+      "id": "jobicy-169043",
+      "title": "Stardex - Full Stack Engineer",
+      "company": "Silver.dev",
+      "location": "Argentina",
+      "salary": "USD 60,000 - 75,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T12:11:57+00:00",
+      "url": "https://jobicy.com/jobs/169043-stardex-full-stack-engineer"
+    },
+    {
+      "id": "jobicy-168991",
+      "title": "Senior Data Scientist",
+      "company": "Monzo",
+      "location": "UK",
+      "salary": "GBP 80,000 - 95,000/yearly",
+      "tags": [
+        "Remote",
+        "Data and Analytics",
+        "Data"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:57:59+00:00",
+      "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11"
+    },
+    {
+      "id": "jobicy-168983",
+      "title": "Senior Revenue Forecasting & Operations Business Partner",
+      "company": "Caylent",
+      "location": "Brazil",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:57:12+00:00",
+      "url": "https://jobicy.com/jobs/168983-senior-revenue-forecasting-operations-business-partner-2"
+    },
+    {
+      "id": "jobicy-168979",
+      "title": "Principal Cloud Software Architect",
+      "company": "Caylent",
+      "location": "Mexico",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:57:04+00:00",
+      "url": "https://jobicy.com/jobs/168979-principal-cloud-software-architect-2"
+    },
+    {
+      "id": "jobicy-168974",
+      "title": "Human Resources Generalist",
+      "company": "Caylent",
+      "location": "Mexico",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:56:23+00:00",
+      "url": "https://jobicy.com/jobs/168974-human-resources-generalist-2"
+    },
+    {
+      "id": "jobicy-168969",
+      "title": "VP, Strategic Pursuit - USA",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:52:05+00:00",
+      "url": "https://jobicy.com/jobs/168969-vp-strategic-pursuit-usa"
+    },
+    {
+      "id": "jobicy-168966",
+      "title": "Sr. Staff Product Manager-Cloud",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:51:44+00:00",
+      "url": "https://jobicy.com/jobs/168966-sr-staff-product-manager-cloud"
+    },
+    {
+      "id": "jobicy-168962",
+      "title": "Senior Sales Engineer",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:51:10+00:00",
+      "url": "https://jobicy.com/jobs/168962-senior-sales-engineer-13"
+    },
+    {
+      "id": "jobicy-168957",
+      "title": "Senior Director, CX Business and Innovation",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:51:03+00:00",
+      "url": "https://jobicy.com/jobs/168957-senior-director-cx-business-and-innovation"
+    },
+    {
+      "id": "jobicy-168953",
+      "title": "People Enablement Specialist- Contract",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:50:21+00:00",
+      "url": "https://jobicy.com/jobs/168953-people-enablement-specialist-contract"
+    },
+    {
+      "id": "jobicy-168949",
+      "title": "Manager, SDR",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:50:14+00:00",
+      "url": "https://jobicy.com/jobs/168949-manager-sdr"
+    },
+    {
+      "id": "jobicy-168944",
+      "title": "Director of Security-AppSec & Vulnerability",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:49:25+00:00",
+      "url": "https://jobicy.com/jobs/168944-director-of-security-appsec-vulnerability"
+    },
+    {
+      "id": "jobicy-168940",
+      "title": "Contract - Senior, Talent Acquisition Specialist (Technical)",
+      "company": "EDB",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:49:20+00:00",
+      "url": "https://jobicy.com/jobs/168940-contract-senior-talent-acquisition-specialist-technical"
+    },
+    {
+      "id": "jobicy-168938",
+      "title": "AI Principal Technical Consultant, AI Services",
+      "company": "AHEAD",
+      "location": "USA",
+      "salary": "USD 230,000 - 300,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:49:18+00:00",
+      "url": "https://jobicy.com/jobs/168938-ai-principal-technical-consultant-ai-services"
+    },
+    {
+      "id": "jobicy-168936",
+      "title": "Contract - Senior, Talent Acquisition Specialist (Sales)",
+      "company": "EDB",
+      "location": "Canada",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:48:40+00:00",
+      "url": "https://jobicy.com/jobs/168936-contract-senior-talent-acquisition-specialist-sales-3"
+    },
+    {
+      "id": "jobicy-168934",
+      "title": "AI Principal Consultant, AI Services",
+      "company": "AHEAD",
+      "location": "USA",
+      "salary": "USD 250,000 - 300,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:48:37+00:00",
+      "url": "https://jobicy.com/jobs/168934-ai-principal-consultant-ai-services"
+    },
+    {
+      "id": "jobicy-168930",
+      "title": "Founding Director of Marketing",
+      "company": "Tracebit",
+      "location": "USA",
+      "salary": "USD 150,000 - 250,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T11:48:28+00:00",
+      "url": "https://jobicy.com/jobs/168930-founding-director-of-marketing"
+    },
+    {
+      "id": "jobicy-168905",
+      "title": "Senior Software Engineer, Product/AI",
+      "company": "Customer.io",
+      "location": "LATAM, Canada, USA",
+      "salary": "USD 150,000 - 250,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:30:40+00:00",
+      "url": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2"
+    },
+    {
+      "id": "jobicy-168902",
+      "title": "Head of People AI & Automation",
+      "company": "AlphaSense",
+      "location": "Finland, UK",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:30:10+00:00",
+      "url": "https://jobicy.com/jobs/168902-head-of-people-ai-automation"
+    },
+    {
+      "id": "jobicy-168901",
+      "title": "Senior Counsel​, Litigation & Employment",
+      "company": "Kaseya",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:27:35+00:00",
+      "url": "https://jobicy.com/jobs/168901-senior-counsel-litigation-employment"
+    },
+    {
+      "id": "jobicy-168899",
+      "title": "Customer Success Manager",
+      "company": "Popl Co",
+      "location": "USA",
+      "salary": "USD 100,000 - 150,000/yearly",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:27:30+00:00",
+      "url": "https://jobicy.com/jobs/168899-customer-success-manager-75"
+    },
+    {
+      "id": "jobicy-168895",
+      "title": "Machine Learning Engineer",
+      "company": "Helm.ai",
+      "location": "USA",
+      "salary": "USD 150,000 - 250,000/yearly",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "Machine Learning"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:27:04+00:00",
+      "url": "https://jobicy.com/jobs/168895-machine-learning-engineer-10"
+    },
+    {
+      "id": "jobicy-168893",
+      "title": "Strategy & Ops Lead, Applied AI",
+      "company": "Clipboard",
+      "location": "USA",
+      "salary": "USD 130,000 - 160,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:26:58+00:00",
+      "url": "https://jobicy.com/jobs/168893-strategy-ops-lead-applied-ai-2"
+    },
+    {
+      "id": "jobicy-168892",
+      "title": "Senior Counsel, Commercial & Technology Transactions",
+      "company": "Kaseya",
+      "location": "USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:26:56+00:00",
+      "url": "https://jobicy.com/jobs/168892-senior-counsel-commercial-technology-transactions"
+    },
+    {
+      "id": "jobicy-168891",
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-14T08:26:54+00:00",
+      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure"
+    },
+    {
       "id": "jobicy-168852",
       "title": "Field Account Executive | Italian Market (Torino)",
       "company": "Lexroom",
@@ -4013,501 +4508,6 @@
       "postedAt": "Just now",
       "postedAtISO": "2026-12-05T07:48:11+00:00",
       "url": "https://jobicy.com/jobs/167488-enterprise-account-executive-47"
-    },
-    {
-      "id": "jobicy-164568",
-      "title": "Brazilian Subject Matter Expert in Home & Garden",
-      "company": "Welo Global",
-      "location": "Brazil",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:59+00:00",
-      "url": "https://jobicy.com/jobs/164568-brazilian-subject-matter-expert-in-home-garden"
-    },
-    {
-      "id": "jobicy-164567",
-      "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
-      "company": "Welo Global",
-      "location": "Brazil",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:57+00:00",
-      "url": "https://jobicy.com/jobs/164567-brazilian-subject-matter-expert-in-games-puzzles-play"
-    },
-    {
-      "id": "jobicy-158800",
-      "title": "AI Trainers Network - Swahili",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:27+00:00",
-      "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili"
-    },
-    {
-      "id": "jobicy-158798",
-      "title": "AI Trainers Network - Somali",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:25+00:00",
-      "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali"
-    },
-    {
-      "id": "jobicy-158794",
-      "title": "AI Trainers Network - Romanian",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:23+00:00",
-      "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian"
-    },
-    {
-      "id": "jobicy-158734",
-      "title": "AI Trainers Network - Irish",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:11:16+00:00",
-      "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish"
-    },
-    {
-      "id": "jobicy-159011",
-      "title": "Head of MarTech & Growth",
-      "company": "Banyan Software",
-      "location": "Germany",
-      "salary": "EUR 70,000 - 100,000/yearly",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:54+00:00",
-      "url": "https://jobicy.com/jobs/159011-head-of-martech-growth"
-    },
-    {
-      "id": "jobicy-159004",
-      "title": "Hydrus - Session Director - Spanish (Argentina) - V2",
-      "company": "Welo Global",
-      "location": "Argentina",
-      "salary": "USD 55 - 55/hourly",
-      "tags": [
-        "Remote",
-        "Design",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:50+00:00",
-      "url": "https://jobicy.com/jobs/159004-hydrus-session-director-spanish-argentina-v2"
-    },
-    {
-      "id": "jobicy-159003",
-      "title": "Global Head of Cloud Alliances",
-      "company": "Canonical",
-      "location": "EMEA, LATAM, Canada, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:48+00:00",
-      "url": "https://jobicy.com/jobs/159003-global-head-of-cloud-alliances"
-    },
-    {
-      "id": "jobicy-159001",
-      "title": "Tech Lead",
-      "company": "Enumerate",
-      "location": "LATAM",
-      "salary": "USD 3,500 - 4,500/monthly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:43+00:00",
-      "url": "https://jobicy.com/jobs/159001-tech-lead"
-    },
-    {
-      "id": "jobicy-159016",
-      "title": "Senior Product Designer",
-      "company": "NetBox Labs",
-      "location": "USA",
-      "salary": "USD 175,000 - 195,000/yearly",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:37+00:00",
-      "url": "https://jobicy.com/jobs/159016-senior-product-designer-17"
-    },
-    {
-      "id": "jobicy-158990",
-      "title": "Partner Manager, Nordics & Benelux",
-      "company": "Chainguard",
-      "location": "Denmark, Netherlands, Norway, Sweden",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:30+00:00",
-      "url": "https://jobicy.com/jobs/158990-partner-manager-nordics-benelux"
-    },
-    {
-      "id": "jobicy-158982",
-      "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:24+00:00",
-      "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content"
-    },
-    {
-      "id": "jobicy-159000",
-      "title": "Hydrus - Session Director - Portuguese (BR) - V2",
-      "company": "Welo Global",
-      "location": "Brazil",
-      "salary": "USD 50 - 50/hourly",
-      "tags": [
-        "Remote",
-        "Design",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:09:16+00:00",
-      "url": "https://jobicy.com/jobs/159000-hydrus-session-director-portuguese-br-v2"
-    },
-    {
-      "id": "jobicy-158961",
-      "title": "Business Solutions Partner - Enterprise AI",
-      "company": "6sense",
-      "location": "Costa Rica",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:08:57+00:00",
-      "url": "https://jobicy.com/jobs/158961-business-solutions-partner-enterprise-ai"
-    },
-    {
-      "id": "jobicy-158980",
-      "title": "English to Lao Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:08:52+00:00",
-      "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content"
-    },
-    {
-      "id": "jobicy-158972",
-      "title": "Chinese Translator",
-      "company": "Welo Global",
-      "location": "China",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:08:46+00:00",
-      "url": "https://jobicy.com/jobs/158972-chinese-translator"
-    },
-    {
-      "id": "jobicy-158949",
-      "title": "Direct Tax Lead",
-      "company": "Elevenlabs",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:08:44+00:00",
-      "url": "https://jobicy.com/jobs/158949-direct-tax-lead"
-    },
-    {
-      "id": "jobicy-158948",
-      "title": "Product Manager - Ubuntu",
-      "company": "Canonical",
-      "location": "EMEA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-05T03:08:43+00:00",
-      "url": "https://jobicy.com/jobs/158948-product-manager-ubuntu"
-    },
-    {
-      "id": "jobicy-158743",
-      "title": "AI Trainers Network - Latvian",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:22+00:00",
-      "url": "https://jobicy.com/jobs/158743-ai-trainers-network-latvian"
-    },
-    {
-      "id": "jobicy-158741",
-      "title": "AI Trainers Network - Lao",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:20+00:00",
-      "url": "https://jobicy.com/jobs/158741-ai-trainers-network-lao"
-    },
-    {
-      "id": "jobicy-158739",
-      "title": "AI Trainers Network - Kyrgyz",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:19+00:00",
-      "url": "https://jobicy.com/jobs/158739-ai-trainers-network-kyrgyz"
-    },
-    {
-      "id": "jobicy-158737",
-      "title": "AI Trainers Network - Italian",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:17+00:00",
-      "url": "https://jobicy.com/jobs/158737-ai-trainers-network-italian"
-    },
-    {
-      "id": "jobicy-158756",
-      "title": "Principal Product Manager, AI Workflows",
-      "company": "Mural",
-      "location": "USA",
-      "salary": "USD 210,120 - 262,650/yearly",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:12+00:00",
-      "url": "https://jobicy.com/jobs/158756-principal-product-manager-ai-workflows"
-    },
-    {
-      "id": "jobicy-158726",
-      "title": "AI Trainers Network - Hebrew",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:28:09+00:00",
-      "url": "https://jobicy.com/jobs/158726-ai-trainers-network-hebrew"
-    },
-    {
-      "id": "jobicy-158731",
-      "title": "AI Trainers Network - Hungarian",
-      "company": "Welo Global",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:55+00:00",
-      "url": "https://jobicy.com/jobs/158731-ai-trainers-network-hungarian"
-    },
-    {
-      "id": "jobicy-158686",
-      "title": "Senior Demand Generation Manager",
-      "company": "Fieldguide",
-      "location": "USA",
-      "salary": "USD 150,000 - 175,000/yearly",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:42+00:00",
-      "url": "https://jobicy.com/jobs/158686-senior-demand-generation-manager-4"
-    },
-    {
-      "id": "jobicy-158719",
-      "title": "Staff Data Scientist",
-      "company": "Monzo",
-      "location": "UK",
-      "salary": "GBP 124,400 - 165,000/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:34+00:00",
-      "url": "https://jobicy.com/jobs/158719-staff-data-scientist"
-    },
-    {
-      "id": "jobicy-158683",
-      "title": "Senior Social Media & Content Manager",
-      "company": "Fieldguide",
-      "location": "USA",
-      "salary": "USD 145,000 - 165,000/yearly",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:13+00:00",
-      "url": "https://jobicy.com/jobs/158683-senior-social-media-content-manager"
-    },
-    {
-      "id": "jobicy-158680",
-      "title": "Enterprise Account Executive",
-      "company": "Fieldguide",
-      "location": "USA",
-      "salary": "USD 125,000 - 145,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:09+00:00",
-      "url": "https://jobicy.com/jobs/158680-enterprise-account-executive-32"
-    },
-    {
-      "id": "jobicy-158638",
-      "title": "GRC Analyst (EMEA)",
-      "company": "Chainguard",
-      "location": "UK",
-      "salary": "USD 89,000 - 105,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:07+00:00",
-      "url": "https://jobicy.com/jobs/158638-grc-analyst-emea"
-    },
-    {
-      "id": "jobicy-158636",
-      "title": "Marketing Team Lead",
-      "company": "Canonical",
-      "location": "EMEA, LATAM, Canada, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:05+00:00",
-      "url": "https://jobicy.com/jobs/158636-marketing-team-lead"
-    },
-    {
-      "id": "jobicy-158627",
-      "title": "Manager, Product Manager",
-      "company": "Canonical",
-      "location": "EMEA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-04T03:27:01+00:00",
-      "url": "https://jobicy.com/jobs/158627-manager-product-manager"
     }
   ]
 }
