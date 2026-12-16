@@ -1,6 +1,471 @@
 {
   "jobs": [
     {
+      "id": "jobicy-169481",
+      "title": "Field Account Executive | Italian Market (Verona/Padova)",
+      "company": "Lexroom",
+      "location": "Italy",
+      "salary": "EUR 40,000 - 65,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:48:37+00:00",
+      "url": "https://jobicy.com/jobs/169481-field-account-executive-italian-market-verona-padova"
+    },
+    {
+      "id": "jobicy-169480",
+      "title": "Site Reliability Engineer",
+      "company": "Elevenlabs",
+      "location": "Bulgaria, Hungary, Ireland, Italy, Poland, Spain, Switzerland, UK, USA",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Devops",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:48:02+00:00",
+      "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8"
+    },
+    {
+      "id": "jobicy-169479",
+      "title": "Affiliate Manager (Remote - Estonia)",
+      "company": "EverAI",
+      "location": "Estonia",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:43+00:00",
+      "url": "https://jobicy.com/jobs/169479-affiliate-manager-remote-estonia-2"
+    },
+    {
+      "id": "jobicy-169478",
+      "title": "Full-Stack Engineer - Poland",
+      "company": "Elevenlabs",
+      "location": "Poland",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:41+00:00",
+      "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland"
+    },
+    {
+      "id": "jobicy-169477",
+      "title": "Affiliate Manager (Remote - Ukraine)",
+      "company": "EverAI",
+      "location": "Ukraine",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:39+00:00",
+      "url": "https://jobicy.com/jobs/169477-affiliate-manager-remote-ukraine-2"
+    },
+    {
+      "id": "jobicy-169475",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "Elevenlabs",
+      "location": "Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, Switzerland, UAE, UK",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:36+00:00",
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai"
+    },
+    {
+      "id": "jobicy-169474",
+      "title": "Affiliate Manager (Remote - Italy)",
+      "company": "EverAI",
+      "location": "Italy",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:34+00:00",
+      "url": "https://jobicy.com/jobs/169474-affiliate-manager-remote-italy-2"
+    },
+    {
+      "id": "jobicy-169473",
+      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "company": "Elevenlabs",
+      "location": "Poland",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:32+00:00",
+      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland"
+    },
+    {
+      "id": "jobicy-169472",
+      "title": "Affiliate Manager (Remote - Turkey)",
+      "company": "EverAI",
+      "location": "Türkiye",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:47:30+00:00",
+      "url": "https://jobicy.com/jobs/169472-affiliate-manager-remote-turkey-2"
+    },
+    {
+      "id": "jobicy-169471",
+      "title": "Territory Account Manager - Enterprise",
+      "company": "Tenable",
+      "location": "Brazil",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:54+00:00",
+      "url": "https://jobicy.com/jobs/169471-territory-account-manager-enterprise"
+    },
+    {
+      "id": "jobicy-169469",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "company": "Elevenlabs",
+      "location": "Poland",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:50+00:00",
+      "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland"
+    },
+    {
+      "id": "jobicy-169468",
+      "title": "Affiliate Manager (Remote - Bulgaria)",
+      "company": "EverAI",
+      "location": "Bulgaria",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:47+00:00",
+      "url": "https://jobicy.com/jobs/169468-affiliate-manager-remote-bulgaria-2"
+    },
+    {
+      "id": "jobicy-169466",
+      "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo",
+      "company": "Tenable",
+      "location": "Brazil",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:15+00:00",
+      "url": "https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo"
+    },
+    {
+      "id": "jobicy-169464",
+      "title": "Public Sector Partnerships - Australia",
+      "company": "Elevenlabs",
+      "location": "Australia",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:11+00:00",
+      "url": "https://jobicy.com/jobs/169464-public-sector-partnerships-australia-3"
+    },
+    {
+      "id": "jobicy-169463",
+      "title": "Affiliate Manager (Remote - Lithuania)",
+      "company": "EverAI",
+      "location": "Lithuania",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:46:08+00:00",
+      "url": "https://jobicy.com/jobs/169463-affiliate-manager-remote-lithuania-2"
+    },
+    {
+      "id": "jobicy-169457",
+      "title": "Channel Account Manager",
+      "company": "Tenable",
+      "location": "Switzerland",
+      "salary": "CHF 109,000 - 145,666/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:54+00:00",
+      "url": "https://jobicy.com/jobs/169457-channel-account-manager-7"
+    },
+    {
+      "id": "jobicy-169456",
+      "title": "Salesforce Operations Senior Manager",
+      "company": "Superside",
+      "location": "Spain",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:51+00:00",
+      "url": "https://jobicy.com/jobs/169456-salesforce-operations-senior-manager"
+    },
+    {
+      "id": "jobicy-169454",
+      "title": "Technical Solutions Consultant (x/f/m)",
+      "company": "Pigment",
+      "location": "Germany",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:47+00:00",
+      "url": "https://jobicy.com/jobs/169454-technical-solutions-consultant-x-f-m"
+    },
+    {
+      "id": "jobicy-169453",
+      "title": "B2B Marketing - France",
+      "company": "Elevenlabs",
+      "location": "France",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Marketing",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:45+00:00",
+      "url": "https://jobicy.com/jobs/169453-b2b-marketing-france-2"
+    },
+    {
+      "id": "jobicy-169451",
+      "title": "Affiliate Manager (Remote - UAE)",
+      "company": "EverAI",
+      "location": "UAE",
+      "salary": "EUR 30,000 - 45,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:40+00:00",
+      "url": "https://jobicy.com/jobs/169451-affiliate-manager-remote-uae-2"
+    },
+    {
+      "id": "jobicy-169450",
+      "title": "Deal Operations Support",
+      "company": "Okta",
+      "location": "Philippines",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:44:00+00:00",
+      "url": "https://jobicy.com/jobs/169450-deal-operations-support"
+    },
+    {
+      "id": "jobicy-169448",
+      "title": "Ontologist [gn] | Actian Ontology Lab APAG",
+      "company": "Actian",
+      "location": "Australia",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Data and Analytics",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:43:55+00:00",
+      "url": "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag"
+    },
+    {
+      "id": "jobicy-169406",
+      "title": "Director, Servicing AI & Strategic Projects",
+      "company": "Goodleap",
+      "location": "USA",
+      "salary": "USD 145,000 - 155,000/yearly",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T10:37:23+00:00",
+      "url": "https://jobicy.com/jobs/169406-director-servicing-ai-strategic-projects"
+    },
+    {
+      "id": "jobicy-169400",
+      "title": "Senior, Talent Acquisition Specialist - Technical",
+      "company": "EDB",
+      "location": "Canada",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:57:21+00:00",
+      "url": "https://jobicy.com/jobs/169400-senior-talent-acquisition-specialist-technical-2"
+    },
+    {
+      "id": "jobicy-169398",
+      "title": "Senior Account Executive – US State & Local (SLED)",
+      "company": "Neo4j",
+      "location": "USA",
+      "salary": "USD 250,000 - 350,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:56:55+00:00",
+      "url": "https://jobicy.com/jobs/169398-senior-account-executive-us-state-local-sled"
+    },
+    {
+      "id": "jobicy-169320",
+      "title": "Account Executive, Strategic",
+      "company": "FullStory",
+      "location": "USA",
+      "salary": "USD 145,000 - 165,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:46:26+00:00",
+      "url": "https://jobicy.com/jobs/169320-account-executive-strategic"
+    },
+    {
+      "id": "jobicy-169315",
+      "title": "Forward Deployed Engineer, AI Adoption Acceleration",
+      "company": "Kong Inc.",
+      "location": "UK",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:40:07+00:00",
+      "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration"
+    },
+    {
+      "id": "jobicy-169313",
+      "title": "Payroll Specialist",
+      "company": "UpGuard",
+      "location": "Philippines",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "All others",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:39:38+00:00",
+      "url": "https://jobicy.com/jobs/169313-payroll-specialist-2"
+    },
+    {
+      "id": "jobicy-169311",
+      "title": "Staff Customer Success Manager",
+      "company": "Kong Inc.",
+      "location": "France",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Customer Service",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:39:33+00:00",
+      "url": "https://jobicy.com/jobs/169311-staff-customer-success-manager-2"
+    },
+    {
+      "id": "jobicy-169309",
+      "title": "Data Platform & Product Analytics Engineer",
+      "company": "Animoca Brands Limited",
+      "location": "Hong Kong",
+      "salary": "Competitive",
+      "tags": [
+        "Remote",
+        "Data and Analytics",
+        "Data"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:38:59+00:00",
+      "url": "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer"
+    },
+    {
+      "id": "jobicy-169306",
+      "title": "Sales Engineer (UK)",
+      "company": "UpGuard",
+      "location": "UK",
+      "salary": "GBP 75,000 - 90,000/yearly",
+      "tags": [
+        "Remote",
+        "Sales",
+        "AI"
+      ],
+      "postedAt": "Just now",
+      "postedAtISO": "2026-12-16T09:38:54+00:00",
+      "url": "https://jobicy.com/jobs/169306-sales-engineer-uk-4"
+    },
+    {
       "id": "jobicy-169232",
       "title": "Senior Engineering Manager – Payments (100% Remote within Spain)",
       "company": "Docplanner",
@@ -524,6 +989,21 @@
       "postedAt": "Just now",
       "postedAtISO": "2026-12-15T09:11:54+00:00",
       "url": "https://jobicy.com/jobs/169121-head-of-people"
+    },
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "salary": "$170k - $200k",
+      "tags": [
+        "Remote",
+        "Software Development",
+        "AI"
+      ],
+      "postedAt": "2 days ago",
+      "postedAtISO": "2026-12-14T20:34:41",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
     },
     {
       "id": "jobicy-169066",
@@ -4025,487 +4505,6 @@
       "postedAt": "Just now",
       "postedAtISO": "2026-12-07T10:22:59+00:00",
       "url": "https://jobicy.com/jobs/167851-customer-support-engineer-tier-1-windows-mexico"
-    },
-    {
-      "id": "jobicy-167849",
-      "title": "Enterprise Account Executive - Florida",
-      "company": "Glow",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:20:32+00:00",
-      "url": "https://jobicy.com/jobs/167849-enterprise-account-executive-florida"
-    },
-    {
-      "id": "jobicy-167844",
-      "title": "Enterprise Account Executive - Philadelphia",
-      "company": "Glow",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:35+00:00",
-      "url": "https://jobicy.com/jobs/167844-enterprise-account-executive-philadelphia"
-    },
-    {
-      "id": "jobicy-167842",
-      "title": "Enterprise Account Executive - Missouri",
-      "company": "Glow",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:30+00:00",
-      "url": "https://jobicy.com/jobs/167842-enterprise-account-executive-missouri"
-    },
-    {
-      "id": "jobicy-167841",
-      "title": "Data Scientist - Music Promotion",
-      "company": "Spotify",
-      "location": "USA",
-      "salary": "USD 94,584 - 135,121/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:28+00:00",
-      "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3"
-    },
-    {
-      "id": "jobicy-167840",
-      "title": "Senior Field & Channel Marketing Manager (West)",
-      "company": "Glow",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:25+00:00",
-      "url": "https://jobicy.com/jobs/167840-senior-field-channel-marketing-manager-west"
-    },
-    {
-      "id": "jobicy-167838",
-      "title": "Data Scientist - Music Mission",
-      "company": "Spotify",
-      "location": "USA",
-      "salary": "USD 116,994 - 167,135/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:22+00:00",
-      "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2"
-    },
-    {
-      "id": "jobicy-167836",
-      "title": "Technical Account Manager",
-      "company": "Glow",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T10:19:16+00:00",
-      "url": "https://jobicy.com/jobs/167836-technical-account-manager-16"
-    },
-    {
-      "id": "jobicy-167828",
-      "title": "Enterprise Account Executive - Bay Area",
-      "company": "Chainguard",
-      "location": "USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T05:06:24+00:00",
-      "url": "https://jobicy.com/jobs/167828-enterprise-account-executive-bay-area-2"
-    },
-    {
-      "id": "jobicy-167827",
-      "title": "Member of Technical Staff - Training Platform",
-      "company": "Prime Intellect",
-      "location": "USA",
-      "salary": "USD 150,000 - 300,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T05:06:22+00:00",
-      "url": "https://jobicy.com/jobs/167827-member-of-technical-staff-training-platform"
-    },
-    {
-      "id": "jobicy-167823",
-      "title": "Cyber Defense Manager",
-      "company": "Chainguard",
-      "location": "USA",
-      "salary": "USD 205,000 - 237,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T05:06:11+00:00",
-      "url": "https://jobicy.com/jobs/167823-cyber-defense-manager"
-    },
-    {
-      "id": "jobicy-167822",
-      "title": "Member of Technical Staff - GPU Infrastructure",
-      "company": "Prime Intellect",
-      "location": "APAC, USA",
-      "salary": "USD 150,000 - 300,000/yearly",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-07T05:06:08+00:00",
-      "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
-    },
-    {
-      "id": "jobicy-167767",
-      "title": "System Engineer (Compute Node)",
-      "company": "Nebius",
-      "location": "Europe",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:45:34+00:00",
-      "url": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2"
-    },
-    {
-      "id": "jobicy-167765",
-      "title": "Forward Deployed Engineer",
-      "company": "FieldAI",
-      "location": "Japan, South Korea",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:45:15+00:00",
-      "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18"
-    },
-    {
-      "id": "jobicy-167756",
-      "title": "Senior Mobile Software Engineer - Android & iOS",
-      "company": "Cresta",
-      "location": "Canada, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:41:37+00:00",
-      "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios"
-    },
-    {
-      "id": "jobicy-167751",
-      "title": "Senior Machine Learning Engineer",
-      "company": "Cresta",
-      "location": "USA",
-      "salary": "USD 205,000 - 270,000/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Machine Learning"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:40:56+00:00",
-      "url": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4"
-    },
-    {
-      "id": "jobicy-167746",
-      "title": "Senior Infrastructure Engineer/SRE",
-      "company": "Cresta",
-      "location": "USA",
-      "salary": "USD 205,000 - 270,000/yearly",
-      "tags": [
-        "Remote",
-        "Devops",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:40:20+00:00",
-      "url": "https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre"
-    },
-    {
-      "id": "jobicy-167740",
-      "title": "Senior Full Stack Engineer - Conversation Intelligence",
-      "company": "Cresta",
-      "location": "Canada, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:40:11+00:00",
-      "url": "https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence"
-    },
-    {
-      "id": "jobicy-167731",
-      "title": "Data Analyst II",
-      "company": "Motive",
-      "location": "APAC",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:38+00:00",
-      "url": "https://jobicy.com/jobs/167731-data-analyst-ii"
-    },
-    {
-      "id": "jobicy-167737",
-      "title": "Head of Demand Generation & ABM",
-      "company": "Inato",
-      "location": "USA",
-      "salary": "USD 180,000 - 240,000/yearly",
-      "tags": [
-        "Remote",
-        "Marketing",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:29+00:00",
-      "url": "https://jobicy.com/jobs/167737-head-of-demand-generation-abm"
-    },
-    {
-      "id": "jobicy-167736",
-      "title": "Marketing Engineer (AI Agents)",
-      "company": "Cresta",
-      "location": "USA",
-      "salary": "USD 160,000 - 280,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:27+00:00",
-      "url": "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents"
-    },
-    {
-      "id": "jobicy-167735",
-      "title": "Enterprise Account Executive, Networks",
-      "company": "Motive",
-      "location": "USA",
-      "salary": "USD 200 - 300/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:24+00:00",
-      "url": "https://jobicy.com/jobs/167735-enterprise-account-executive-networks"
-    },
-    {
-      "id": "jobicy-167733",
-      "title": "Sales Director - Site Partnerships",
-      "company": "Inato",
-      "location": "USA",
-      "salary": "USD 185,000 - 300,000/yearly",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:19+00:00",
-      "url": "https://jobicy.com/jobs/167733-sales-director-site-partnerships"
-    },
-    {
-      "id": "jobicy-167732",
-      "title": "Applied Data Scientist",
-      "company": "Cresta",
-      "location": "USA",
-      "salary": "USD 155,000 - 185,000/yearly",
-      "tags": [
-        "Remote",
-        "Data and Analytics",
-        "Data"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:37:17+00:00",
-      "url": "https://jobicy.com/jobs/167732-applied-data-scientist"
-    },
-    {
-      "id": "jobicy-167727",
-      "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
-      "company": "JumpCloud",
-      "location": "Brazil",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:35:02+00:00",
-      "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil"
-    },
-    {
-      "id": "jobicy-167726",
-      "title": "Legal Engineer (Transactional or In-house)",
-      "company": "Harvey",
-      "location": "Germany",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:34:45+00:00",
-      "url": "https://jobicy.com/jobs/167726-legal-engineer-transactional-or-in-house"
-    },
-    {
-      "id": "jobicy-167723",
-      "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:34:38+00:00",
-      "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico"
-    },
-    {
-      "id": "jobicy-167722",
-      "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
-      "company": "Harvey",
-      "location": "Mexico",
-      "salary": "MXV 800,000 - 900,000/yearly",
-      "tags": [
-        "Remote",
-        "Customer Service",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:34:36+00:00",
-      "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking"
-    },
-    {
-      "id": "jobicy-167720",
-      "title": "Chief of Staff, Office of the CTO - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:34:32+00:00",
-      "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico"
-    },
-    {
-      "id": "jobicy-167719",
-      "title": "Legal Engineer",
-      "company": "Harvey",
-      "location": "Sweden",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "All others",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:34:29+00:00",
-      "url": "https://jobicy.com/jobs/167719-legal-engineer-3"
-    },
-    {
-      "id": "jobicy-167718",
-      "title": "AI/ML Engineer",
-      "company": "Melotech",
-      "location": "Germany, UK, USA",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "Machine Learning",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:33:58+00:00",
-      "url": "https://jobicy.com/jobs/167718-ai-ml-engineer"
-    },
-    {
-      "id": "jobicy-167717",
-      "title": "Channel Account Manager, MSP - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "salary": "Competitive",
-      "tags": [
-        "Remote",
-        "Sales",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:33:56+00:00",
-      "url": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico"
-    },
-    {
-      "id": "jobicy-167714",
-      "title": "AI Product Engineer",
-      "company": "Finary",
-      "location": "Europe",
-      "salary": "EUR 65,000 - 80,000/yearly",
-      "tags": [
-        "Remote",
-        "Software Development",
-        "AI"
-      ],
-      "postedAt": "Just now",
-      "postedAtISO": "2026-12-06T08:33:50+00:00",
-      "url": "https://jobicy.com/jobs/167714-ai-product-engineer-2"
     }
   ]
 }
